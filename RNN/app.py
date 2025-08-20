@@ -17,8 +17,8 @@ def load_data(file_path):
                 labels.append(parts[1])
     return texts, labels
 
-train_texts, train_labels = load_data(r"C:\Users\dell\Desktop\DATA SICENCE\1-july-2025-Data-Science\deep learning\RNN\data\train.txt")
-test_texts, test_labels   = load_data(r"C:\Users\dell\Desktop\DATA SICENCE\1-july-2025-Data-Science\deep learning\RNN\data\test.txt")
+train_texts, train_labels = load_data(r"C:\Users\nandi\OneDrive\Desktop\data science\1st-july-data-science-\deep learning\RNN\data\train.txt")
+test_texts, test_labels   = load_data(r"C:\Users\nandi\OneDrive\Desktop\data science\1st-july-data-science-\deep learning\RNN\data\test.txt")
 
 
 # -----------------------------
